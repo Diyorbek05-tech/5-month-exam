@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Asaxiy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="p-2">
+    <nav class="flex justify-between items-center p-4 bg-white md:hidden">
+      <div class="text-lg font-bold">
+        <!-- logo bosh sahifaga yolak -->
+        <a href="./index.html"><img src="./assets/Logo.png" alt="" /></a>
+      </div>
+      <button id="menu-btn" class="text-2xl focus:outline-none">☰</button>
+    </nav>
+    <div id="menu" class="hidden flex-col gap-4 p-4 bg-white md:hidden">
+      <div class="flex items-center space-x-3">
+        <img src="./assets/oplatit.png" />
+        <p class="font-bold opacity-[60%]">Оплатить</p>
+      </div>
+      <div class="flex items-center space-x-3">
+        <img src="./assets/otsledit.png" />
+        <p class="font-bold opacity-[60%]">Отследить заказ</p>
+      </div>
+      <div class="flex items-center space-x-3">
+        <div class="w-[10%]">
+          <img
+            src="https://asaxiy.uz/custom-assets/images/icons/header/icons8-new-product.svg"
+          />
+        </div>
+        <p class="font-bold opacity-[60%]">Новинки</p>
+      </div>
+      <div class="flex items-center space-x-3">
+        <img src="https://asaxiy.uz/custom-assets/images/icons/news.svg" />
+        <p class="font-bold opacity-[60%]">Новости</p>
+      </div>
+      <div class="flex items-center space-x-3">
+        <img
+          src="https://asaxiy.uz/custom-assets/images/icons/info-black.svg"
+        />
+        <p class="font-bold opacity-[60%]">О нас</p>
+      </div>
+      <h3 class="font-bold text-xl">Доставка и магазины</h3>
+    </div>
+
+    <nav class="hidden md:flex justify-between p-4 items-center">
+      <div class="flex items-center space-x-3">
+        <a href="./index.html"><img src="./assets/logo.png" alt="" /></a>
+        <div
+          class="bg-[#006BFF] rounded-xl py-2 text-white px-3 font-bold text-[16px]"
+        >
+          ☰Категории
+        </div>
+        <div class="flex w-full max-w-md items-center">
+          <input
+            type="text"
+            placeholder="Поиск..."
+            class="flex-grow max-w-[400px] rounded border border-[#006BFF] px-4 py-2 text-sm placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-blue-500"
+          />
+          <button
+            class="rounded bg-[#006BFF] px-4 py-2 text-white text-[16px] hover:bg-blue-700 transition-colors"
+          >
+            Искать
+          </button>
+        </div>
+      </div>
+      <div class="flex space-x-12">
+        <div class="flex flex-col items-center space-y-1">
+          <div>
+            <img src="./assets/srav.png" />
+          </div>
+          <p class="text-[12px]">Сравнение</p>
+        </div>
+        <div class="flex flex-col items-center space-y-1">
+          <div>
+            <img src="./assets/oplatit.png" />
+          </div>
+          <p class="text-[12px]">Оплатить</p>
+        </div>
+        <div class="flex flex-col items-center space-y-1">
+          <div>
+            <img src="./assets/otsledit.png" />
+          </div>
+          <p class="text-[12px]">Отследить</p>
+        </div>
+        <div class="flex flex-col items-center space-y-1">
+          <div>
+            <img src="./assets/korzina.png" />
+          </div>
+          <p class="text-[12px]">Корзина</p>
+        </div>
+        <div class="flex flex-col items-center space-y-1">
+          <div>
+            <img src="./assets/izbran.png" />
+          </div>
+          <p class="text-[12px]">Избранное</p>
+        </div>
+        <div class="flex flex-col items-center space-y-1">
+          <div>
+            <img src="./assets/uzb.png" />
+          </div>
+          <p class="text-[12px]">O'zbekcha</p>
+        </div>
+        <div class="flex flex-col items-center space-y-1">
+          <div>
+            <img src="./assets/voyti.png" />
+          </div>
+          <p class="text-[12px]">Войти</p>
+        </div>
+      </div>
+    </nav>
+    <hr />
+
+    <nav class="hidden md:flex justify-between p-4 items-center">
+      <a href="#">Супер цена</a>
+      <a href="#">0-0-6</a>
+      <a href="#">Смартфоны</a>
+      <a href="#">Бытовая техника</a>
+      <a href="#">Книги</a>
+      <a href="#">Телевизоры</a>
+      <a href="#">Ноутбуки</a>
+    </nav>
+
+    <section id="empty-liked" class="p-2 m-auto mt-10 hidden">
+      <div class="flex space-x-2 mt-3">
+        <h3 class="text-[#858997] text-[13px]">Главная</h3>
+        <h3 class="text-[#858997] text-[13px]">></h3>
+        <h3 class="text-[13px] text-[13px]">Избранное</h3>
+      </div>
+      <div class="flex flex-col items-center my-14 md:my-[90px] justify-center">
+        <div><img src="./assets/likeblue.png" alt="" /></div>
+        <h4 class="text-[#212529] text-[20px] font-bold mt-6">
+          Нет любимых продуктов
+        </h4>
+        <h4 class="text-[#212529] text-[16px] mt-2">
+          Добавить с символом ❤️ на продукте
+        </h4>
+      </div>
+    </section>
+
+    <section
+      id="liked-products"
+      class="m-auto grid grid grid-cols-2 md:grid-cols-5 gap-5"
+    ></section>
+
+    <section class="bg-[#006BFF] p-2">
+      <div class="md:flex md:justify-between bg-white rounded-xl py-2 px-4">
+        <div class="flex space-x-7 items-center my-4">
+          <div><img src="./assets/karopka.png" /></div>
+          <div>
+            <h4 class="text-[#282830] text-[16px]">
+              Больше не нужно ходить на базар
+            </h4>
+            <p class="text-[#858997] text-[14px] max-w-[160px]">
+              У нас выгодные цены и доставка до дома
+            </p>
+          </div>
+        </div>
+        <div class="flex space-x-7 items-center">
+          <div><img src="./assets/mashina.png" /></div>
+          <div>
+            <h4 class="text-[#282830] text-[16px]">Быстрая доставка</h4>
+            <p class="text-[#858997] text-[14px] max-w-[160px]">
+              Наш сервис удивит вас
+            </p>
+          </div>
+        </div>
+        <div class="flex space-x-7 items-center my-4">
+          <div><img src="./assets/qaytarish.png" /></div>
+          <div>
+            <h4 class="text-[#282830] text-[16px]">Удобства для вас</h4>
+            <p class="text-[#858997] text-[14px] max-w-[160px]">
+              Быстрое оформление и гарантия на возврат в случае неисправности
+            </p>
+          </div>
+        </div>
+        <div class="flex space-x-7 items-center mb-4">
+          <div><img src="./assets/karta.png" /></div>
+          <div>
+            <h4 class="text-[#282830] text-[16px]">Рассрочка</h4>
+            <p class="text-[#858997] text-[14px] max-w-[160px]">
+              Без предоплаты на 3, 6 или 12 месяцев
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="p-6 py-[30px]">
+      <div class="grid grid-cols-1 gap-1 md:grid-cols-4">
+        <div class="flex flex-col gap-1">
+          <h3 class="text-[#0D0D0D] text-[20px]">Об Asaxiy</h3>
+          <a href="">О нас</a>
+          <a href="">Карьера в Asaxiy</a>
+          <a href="">Лицензии и сертификаты</a>
+          <a href="">Политика Asaxiy</a>
+          <a href="">Контакты</a>
+        </div>
+
+        <div class="flex flex-col gap-1">
+          <h3 class="text-[#0D0D0D] text-[20px]">Покупателям</h3>
+          <a href="">Часто задаваемые вопросы</a>
+          <a href="">Статус «El-yurt ishonchi»</a>
+          <a href="">«Asaxiy Plus»</a>
+          <a href="">Договор публичной оферты «Asaxiy Plus»</a>
+          <a href="">Оферта для рассрочки</a>
+          <a href="">Публичная оферта</a>
+          <a href="">Публичная оферта для онлайн-курсов</a>
+        </div>
+
+        <div class="flex flex-col gap-1">
+          <h3 class="text-[#0D0D0D] text-[20px]">Информации</h3>
+          <a href="">Наши бренды</a>
+          <a href="">Новости</a>
+          <a href="">Блог</a>
+          <a href="">Карта сайта</a>
+        </div>
+
+        <div class="flex flex-col gap-1">
+          <h3 class="text-[#0D0D0D] text-[20px]">Для связи</h3>
+          <div class="flex gap-2">
+            <div><img src="./assets/phone.png" alt="" /></div>
+            <p>+998 71 200 01 05</p>
+          </div>
+
+          <div class="flex gap-2">
+            <div><img src="./assets/sms.png" alt="" /></div>
+            <a href="">info@asaxiy.uz</a>
+          </div>
+
+          <div class="flex gap-2">
+            <div><img src="./assets/tgbot.png" /></div>
+            <a href="">Telegram bot</a>
+          </div>
+
+          <div class="flex gap-2">
+            <div><img src="./assets/location.png" alt="" /></div>
+            <a href="">улица Гавхар 124, Ташкент</a>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-2">
+          <h3 class="text-[#0D0D0D] text-[20px]">Доставка и магазины</h3>
+          <button
+            class="bg-[#F1F5F9] rounded-lg items-center flex justify-between text-[#0F172A] text-[24px] p-4"
+          >
+            <div><img src="./assets/store.png" alt="" /></div>
+            Наши магазины
+            <a href="#">></a>
+          </button>
+          <button
+            class="bg-[#F1F5F9] rounded-lg items-center flex justify-between text-[#0F172A] text-[24px] p-4"
+          >
+            <div><img src="./assets/delivery-footer.png" alt="" /></div>
+            Пункты выдачи
+            <a href="#">></a>
+          </button>
+          <button
+            class="bg-[#F1F5F9] rounded-lg items-center flex justify-between text-[#0F172A] text-[24px] p-4"
+          >
+            <div><img src="./assets/delivery-point.png" alt="" /></div>
+            Доставка <a href="#">></a>
+          </button>
+        </div>
+      </div>
+
+      <div class="pt-[30px]">
+        <div class="flex justify-between items-start">
+          <div>
+            <h3 class="text-[#0D0D0D] text-[20px] font-semibold">
+              Виды оплаты
+            </h3>
+            <div class="flex flex-wrap gap-3 pt-[20px] items-center">
+              <img src="./assets/uzum.png" alt="Uzum" class="h-8 w-auto" />
+              <img src="./assets/payme.png" alt="Payme" class="h-8 w-auto" />
+              <img src="./assets/humo.png" alt="Humo" class="h-8 w-auto" />
+              <img src="./assets/uzcard.png" alt="Uzcard" class="h-8 w-auto" />
+              <img src="./assets/xazna.png" alt="Xazna" class="h-8 w-auto" />
+              <img src="./assets/click.png" alt="Click" class="h-8 w-auto" />
+            </div>
+          </div>
+
+          <div>
+            <h4 class="text-[#0D0D0D] text-[20px] font-semibold">
+              Мы в соц. сетях
+            </h4>
+            <img src="./assets/List.png" alt="" />
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./liked.js"></script>
+  </body>
+</html>
